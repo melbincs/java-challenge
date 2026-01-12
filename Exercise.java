@@ -1,13 +1,13 @@
 import java.util.Scanner;
 public class Exercise {
-    // public static int sum_odd(int n){
-    //     int sum = 0;
-    //     for(int i = 1; i <= n; i++){
-    //         if(i % 2 != 0)
-    //             sum = sum + i;
-    //     }
-    //     return sum;
-    // }
+ public static int sum_odd(int n){
+     int sum = 0;
+     for(int i = 1; i <= n; i++){
+         if(i % 2 != 0)
+             sum = sum + i;
+     }
+    return sum;
+     }
 
         // public static int greater(int a, int b){
         //     int great;
@@ -40,14 +40,14 @@ public class Exercise {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        // int x = sc.nextInt();
-        // int y = sc.nextInt();
-        // int z = sc.nextInt();
-        // System.out.println("Average : "+ ((x + y + z) / 3));
+         int x = sc.nextInt();
+         int y = sc.nextInt();
+         int z = sc.nextInt();
+         System.out.println("Average : "+ ((x + y + z) / 3));
 
 
-    //     int num = sc.nextInt();
-    //    System.out.println(sum_odd(num));
+        int num = sc.nextInt();
+       System.out.println(sum_odd(num));
 
         // int x = sc.nextInt();
         // int y = sc.nextInt();
